@@ -277,6 +277,7 @@ python -m vllm.entrypoints.openai.api_server \
 |---|---|---|
 | NVIDIA DCGM | GPU health, performance, and telemetry monitoring | [DCGM Docs](https://docs.nvidia.com/datacenter/dcgm/) |
 | nvtop | Interactive GPU process monitor (htop for GPUs) | [nvtop GitHub](https://github.com/Syllo/nvtop) |
+| AfterGPU | Wait for a quiet GB10 before launching a job, including when framebuffer memory reads N/A | [AfterGPU GitHub](https://github.com/genomics-dot/aftergpu) |
 | Prometheus + GPU Exporter | GPU metrics scraping for Prometheus | [GPU Exporter GitHub](https://github.com/NVIDIA/dcgm-exporter) |
 | Grafana | GPU dashboard visualization | [Grafana](https://grafana.com/) |
 | Weights & Biases | Experiment tracking for training runs | [wandb.ai](https://wandb.ai/) |
