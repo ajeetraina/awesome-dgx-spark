@@ -258,6 +258,7 @@ python -m vllm.entrypoints.openai.api_server \
 | Triton Inference Server | Multi-framework model serving at scale | [Triton GitHub](https://github.com/triton-inference-server/server) |
 | Text Generation Inference (TGI) | HuggingFace production LLM serving | [TGI GitHub](https://github.com/huggingface/text-generation-inference) |
 | LocalAI | OpenAI-compatible REST API for local models | [LocalAI GitHub](https://github.com/mudler/LocalAI) |
+| SparkStack | One-command private AI stack for the DGX Spark: 95B chat with vision and 512K context, images, speech, embeddings, LiteLLM gateway and LibreChat UI | [GitHub](https://github.com/malvavisc0/SparkStack) |
 
 ### AI Development Frameworks
 
